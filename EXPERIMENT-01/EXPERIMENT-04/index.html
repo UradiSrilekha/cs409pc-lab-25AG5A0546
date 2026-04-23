@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Management System</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    nav { margin-bottom: 20px; }
+    nav a { margin: 0 10px; text-decoration: none; color: blue; }
+    .page { display: none; }
+    .active { display: block; }
+    input { margin: 5px 0; padding: 5px; width: 200px; }
+    button { padding: 5px 10px; }
+  </style>
+</head>
+<body>
+  <h2>Student Management System</h2>
+  <nav>
+    <a href="#" onclick="showPage('home')">Home</a>
+    <a href="#" onclick="showPage('login')">Login</a>
+    <a href="#" onclick="showPage('register')">Register</a>
+    <a href="#" onclick="showPage('contact')">Contact</a>
+    <a href="#" onclick="showPage('about')">About</a>
+  </nav>
+
+  <!-- Home -->
+  <div id="home" class="page active">
+    <h3>Welcome to Student Management System</h3>
+    <p>This system allows students to register and manage their details.</p>
+  </div>
+
+  <!-- Login -->
+  <div id="login" class="page">
+    <h3>Student Login</h3>
+    <label>Email:</label><br>
+    <input type="email" id="loginEmail"><br>
+    <label>Password:</label><br>
+    <input type="password" id="loginPassword"><br>
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- Register -->
+  <div id="register" class="page">
+    <h3>Student Registration</h3>
+    <label>Name:</label><br>
+    <input type="text" id="regName"><br>
+    <label>Email:</label><br>
+    <input type="email" id="regEmail"><br>
+    <label>Password:</label><br>
+    <input type="password" id="regPassword"><br>
+    <button onclick="register()">Register</button>
+  </div>
+
+  <!-- Contact -->
+  <div id="contact" class="page">
+    <h3>Contact Us</h3>
+    <p>Email: support@studentms.com</p>
+    <p>Phone: +91 9876543210</p>
+  </div>
+
+  <!-- About -->
+  <div id="about" class="page">
+    <h3>About Student Management System</h3>
+    <p>This project is developed using HTML and JavaScript to demonstrate basic routing and functionality.</p>
+  </div>
+
+  <!-- Link external JS -->
+  <script src="script.js"></script>
+</body>
+</html>
